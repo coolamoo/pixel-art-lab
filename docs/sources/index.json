@@ -1,0 +1,1516 @@
+{
+ "count": 112,
+ "updated": "2026-12-01",
+ "items": [
+  {
+   "name": "pixelfx",
+   "url": "https://github.com/patch-gg/pixelfx",
+   "source": "GitHub",
+   "tags": [
+    "光影",
+    "动画",
+    "工具"
+   ],
+   "what": "244 个像素特效的小代码库，含萤火虫、鱼群、落叶、樱花、涟漪",
+   "take": "萤火虫各自错拍短脉冲；发光核亮黄→外圈橙→最外近背景，三阶不羽化；鱼群整体斜切、个体相位错开"
+  },
+  {
+   "name": "jumpy",
+   "url": "https://github.com/fishfolk/jumpy",
+   "source": "GitHub",
+   "tags": [
+    "水",
+    "场景",
+    "动物"
+   ],
+   "what": "全鱼题材像素游戏，assets 分 environment/decoration/effects",
+   "take": "水下三层：前景水草剪影压暗、中景最亮、远景发灰；气泡小而稀只标方向"
+  },
+  {
+   "name": "Tiny Creatures",
+   "url": "https://opengameart.org/content/tiny-creatures",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "180 个 16×16 生物，50 多只动物，粗描边，CC0",
+   "take": "16×16 只做粗外轮廓＋一块主色＋一个高光；动物靠剪影（耳、尾、体型）区分"
+  },
+  {
+   "name": "Sodium",
+   "url": "https://lospec.com/palette-list/sodium",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "6 色暗调橙",
+   "take": "橙是 6 级明度阶梯，不是单色提亮，适合光很弱的夜景段"
+  },
+  {
+   "name": "Soft and Cat",
+   "url": "https://lospec.com/palette-list/softcat",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "7 色冷暖低饱和＋2 强调色",
+   "take": "5 个低饱和底色＋2 个高饱和点睛，正好对应「整体灰、只一点亮」"
+  },
+  {
+   "name": "Star-Office-UI",
+   "url": "https://github.com/ringhyacinth/Star-Office-UI",
+   "source": "GitHub",
+   "tags": [
+    "场景",
+    "光影",
+    "道具"
+   ],
+   "what": "像素小办公室场景：角色、桌椅、绿植、台灯暖光",
+   "take": "道具按靠墙／桌面／地面三层堆；暖光只落桌面和角色一侧，墙面留中间调，暗场景不发脏"
+  },
+  {
+   "name": "Mountain at Dusk Background",
+   "url": "https://opengameart.org/content/mountain-at-dusk-background",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影",
+    "场景"
+   ],
+   "what": "ansimuz 的分层可循环黄昏山景，CC0",
+   "take": "天空 3~4 段色阶分开铺；远山与天同色只差一级明度；前景剪影压到近黑，中间留空给主体"
+  },
+  {
+   "name": "Shroomfall assets",
+   "url": "https://github.com/Longie-dotcom/project-shroomfall.assets-aseprite",
+   "source": "GitHub",
+   "tags": [
+    "场景",
+    "道具",
+    "动物"
+   ],
+   "what": "蘑菇森林素材，含树/地砖/家具/船/废墟与小菌人，带 aseprite 源文件",
+   "take": "树冠两三个色块＋顶端一条亮边当光；地砖按网格对齐，道具贴地不画投影线"
+  },
+  {
+   "name": "Whispers of Avalon: Grassland Tileset",
+   "url": "https://opengameart.org/content/whispers-of-avalon-grassland-tileset",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "32×32 草原地砖，含草地、灌木、花、土路过渡块",
+   "take": "同一块草地撒 2~3 种绿点＋边缘过渡块；花和草按密度控制，远景整块填色"
+  },
+  {
+   "name": "The Last Autumn",
+   "url": "https://lospec.com/palette-list/thelastautumn",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "7 色秋日饱和暖调",
+   "take": "暖场景也要三级明度，最深用深棕不用黑；黄色只给最亮一点"
+  },
+  {
+   "name": "Punolite Streetlight",
+   "url": "https://lospec.com/palette-list/streetlite",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "7 色蓝紫街灯夜景",
+   "take": "夜路灯光：蓝紫做环境、暖黄只点在光源附近"
+  },
+  {
+   "name": "Source of Mana",
+   "url": "https://github.com/sourceofmana/sourceofmana",
+   "source": "GitHub",
+   "tags": [
+    "场景",
+    "水",
+    "光影"
+   ],
+   "what": "Godot 4 的 2D 像素 MMORPG，data/graphics 下整套地图角色特效，美术 CC BY-SA 4.0",
+   "take": "水面两帧错位＋一条高光；阴影统一方向且不到纯黑；角色与场景共用一套色板"
+  },
+  {
+   "name": "pixel_adventure",
+   "url": "https://github.com/Spellthorn/pixel_adventure",
+   "source": "GitHub",
+   "tags": [
+    "场景",
+    "动物",
+    "道具"
+   ],
+   "what": "Flutter/Flame 完整项目，assets 分 Background/Terrain/Enemies/Items/Traps",
+   "take": "地形两段式：上缘亮绿、内部深绿；背景分层但每层只用 3~4 色；敌人统一深色描边"
+  },
+  {
+   "name": "Zelda-like tilesets and sprites",
+   "url": "https://opengameart.org/content/zelda-like-tilesets-and-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具"
+   ],
+   "what": "16×16 地表/洞穴/室内三套 tileset ＋角色特效UI，CC0",
+   "take": "屋顶只两级明度、墙面大面积平色，体积靠阴影块；小物件单独 sprite，密度自由控"
+  },
+  {
+   "name": "The Field of the Floating Islands",
+   "url": "https://opengameart.org/content/the-field-of-the-floating-islands",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "植物"
+   ],
+   "what": "16×16 浮空岛自然 tileset：岩石、树、水、雪",
+   "take": "岩石一块主体色＋左上高光＋右下压暗就出体积；水面只两三点亮像素当反光"
+  },
+  {
+   "name": "golden-sunset",
+   "url": "https://lospec.com/palette-list/golden-sunset",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "5 色黄昏：#ffecd6→#ffb873→#cb765c→#7a4a5a→#25213e",
+   "take": "五格就是黄昏明度顺序；最深一格偏紫不偏黑，橙金才不脏"
+  },
+  {
+   "name": "Snail Mail",
+   "url": "https://lospec.com/palette-list/snail-mail",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "动物"
+   ],
+   "what": "15 色自然系：奶白、橄榄、深绿、青灰、灰紫",
+   "take": "奶白＋橄榄不出过饱和；青灰专画石头水面阴影，比纯灰有空气感"
+  },
+  {
+   "name": "Fairydust 8",
+   "url": "https://lospec.com/palette-list/fairydust-8",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "8 色梦幻微光：米金→粉→紫→青",
+   "take": "夜里的萤火虫那种一小点亮，这套最稳"
+  },
+  {
+   "name": "pixel-vault / pixel-plants",
+   "url": "https://github.com/fanquanpp/pixel-vault/tree/main/game/pixel-plants",
+   "source": "GitHub",
+   "tags": [
+    "植物",
+    "道具"
+   ],
+   "what": "中草药像素图谱，白兰白芷半夏菖蒲等，带 aseprite 源文件，MIT",
+   "take": "一根主茎＋左右错位小叶，每片叶只 2~3 像素宽；密而不糊"
+  },
+  {
+   "name": "Pixel-Gem-assets",
+   "url": "https://github.com/IamPierrot/Pixel-Gem-assets",
+   "source": "GitHub",
+   "tags": [
+    "道具",
+    "光影"
+   ],
+   "what": "10 颗动画宝石，8 种配色＋独立 Spark 闪光",
+   "take": "高光只放一侧棱线不平铺渐变；Spark 三帧十字星、中间最亮"
+  },
+  {
+   "name": "[LPC] Birds",
+   "url": "https://opengameart.org/content/lpc-birds",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "15 种鸟，四向飞行与行走动画，CC-BY 4.0",
+   "take": "鸟身子两三块色，翅膀展开是整片剪影；飞行动画两帧＋身体轻微起伏"
+  },
+  {
+   "name": "[LPC] Flowers / Plants / Fungi / Wood",
+   "url": "https://opengameart.org/content/lpc-flowers-plants-fungi-wood",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "道具"
+   ],
+   "what": "花、灌木、小树、蘑菇、落叶、树桩，统一重配成 LPC 色板",
+   "take": "蘑菇奶油伞盖＋一条深色下沿就出体积；不同来源素材重收进一套色板就不跳"
+  },
+  {
+   "name": "Wheat Field",
+   "url": "https://lospec.com/palette-list/wheat-field",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "10 色麦田：麦金、暗金、灰橄榄、深蓝、近黑蓝",
+   "take": "金色只占两格，暗部用深蓝不用黑；灰橄榄是金落到地面的过渡色"
+  },
+  {
+   "name": "16x16 Pigeon, Shrimp, Bee, Snail Pack",
+   "url": "https://opengameart.org/content/16x16-pigeon-shrimp-bee-snail-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "16×16 鸽子、虾、蜜蜂、蜗牛四只条纹动物，CC-BY 4.0",
+   "take": "蜗牛壳两三圈同心色带旋进去；虾节段用明暗交替；16 格内眼睛只 1 像素"
+  },
+  {
+   "name": "Ambient Pixel Art Insects",
+   "url": "https://opengameart.org/content/ambient-pixel-art-insects",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "8×8 环境小虫，每只单独 PNG＋GIF，CC0",
+   "take": "8×8 靠触角/翅膀/腿里挑两样画清楚；2~4 帧循环，适合当远景活物"
+  },
+  {
+   "name": "Sunny Land",
+   "url": "https://opengameart.org/content/sunny-land-2d-pixel-art-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影",
+    "场景",
+    "动画"
+   ],
+   "what": "森林平台跳跃整套：多层视差背景、角色 6 组动画、敌人道具特效，CC0",
+   "take": "森林背景三层视差，前景树叶压暗；光斑是硬边的不规则亮带从树缝斜下，不羽化"
+  },
+  {
+   "name": "Underwater Diving Pack",
+   "url": "https://opengameart.org/content/underwater-diving-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "场景",
+    "光影"
+   ],
+   "what": "水下整套：tileset、视差背景、角色、敌人、水的特效，CC0",
+   "take": "水下远景整块灰蓝、越远越淡；气泡小而稀竖直升；水草前后两簇不同明度读流向"
+  },
+  {
+   "name": "Summers Past-16",
+   "url": "https://lospec.com/palette-list/summers-past-16",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "16 色怀旧夏日：米白、亮黄、陶红、青、蓝",
+   "take": "高光走米白加黄、阴影全落青蓝，逆光暖场景不脏；橙红只在中间调"
+  },
+  {
+   "name": "Animated Pixel Slug",
+   "url": "https://opengameart.org/content/animated-pixel-slug",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "4 帧蛞蝓爬行动画，CC0",
+   "take": "软体靠身体前后两段错位蠕动；4 帧够慢速角色用，宽度不变只改弯曲"
+  },
+  {
+   "name": "Cute forest pixel art kit 32x32",
+   "url": "https://opengameart.org/content/cute-forest-pixel-art-kit-32x32",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "道具",
+    "动物"
+   ],
+   "what": "64 个图标与地砖，含蜗牛蘑菇，全图只用 30 色，CC0",
+   "take": "色数压到 30 整包天然统一；小物件统一 32 方块四周留白，摆放不用对齐"
+  },
+  {
+   "name": "Muckety Mudskipper",
+   "url": "https://opengameart.org/content/muckety-mudskipper-sprites-and-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "水"
+   ],
+   "what": "16×16 弹涂鱼主角＋滩涂地砖，OGA-BY 3.0",
+   "take": "鱼身深色背＋亮色腹、中间断续过渡色；水陆交界画锯齿边＋互相渗色"
+  },
+  {
+   "name": "Tree Collection v2.6",
+   "url": "https://opengameart.org/content/tree-collection-v26-bleeds-game-art",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "64 棵像素树，针叶到阔叶到枯木，CC-BY 3.0",
+   "take": "同款树只换树冠轮廓不动树干配色；树冠最深那格永远贴底部和内侧"
+  },
+  {
+   "name": "[LPC] Rain animation",
+   "url": "https://opengameart.org/content/lpc-rain-animation",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "光影",
+    "动画"
+   ],
+   "what": "64×64 无缝雨，10 帧，LPC 调色板",
+   "take": "雨丝是竖直 2~3 像素短划、只比背景亮一档；速度靠帧间错位不靠拉长线"
+  },
+  {
+   "name": "Rain Animation",
+   "url": "https://opengameart.org/content/rain-animation",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "动画"
+   ],
+   "what": "64×64 无缝雨，轻/中/大三档 16 帧，含模糊与调色",
+   "take": "同一套雨做三档密度，收尾「雨变小」直接换档不用重画"
+  },
+  {
+   "name": "Splash Effect 32x32",
+   "url": "https://opengameart.org/content/splash-effect-32x32",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "动画"
+   ],
+   "what": "32×32 水花帧，另有 water splash 带 GIMP 源文件",
+   "take": "水花三拍：亮水柱起→扁椭圆摊开→散成几点落回；不超过 6 帧，最亮只 1~2 像素"
+  },
+  {
+   "name": "water splash",
+   "url": "https://opengameart.org/content/water-splash",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "动画"
+   ],
+   "what": "带 GIMP 源文件的水花帧序列，CC-BY-SA 3.0",
+   "take": "同上，可拆帧看节奏"
+  },
+  {
+   "name": "Moonlight 15",
+   "url": "https://lospec.com/palette-list/moonlight-15",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影",
+    "水"
+   ],
+   "what": "15 色深蓝到亮青",
+   "take": "夜里水面反光只用最上两格青，本体深蓝，边缘一圈中蓝收口"
+  },
+  {
+   "name": "Benten Pond",
+   "url": "https://lospec.com/palette-list/benten-pond",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "水"
+   ],
+   "what": "21 色池塘：青绿、陶红、暖褐",
+   "take": "补岸边草绿与暖石，和冷水面咬得住"
+  },
+  {
+   "name": "Flight of The Cute Moth - Graphics",
+   "url": "https://opengameart.org/content/flight-of-the-cute-moth-graphics",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画",
+    "光影"
+   ],
+   "what": "横向射击游戏的飞蛾/蝙蝠/小虫图形，2026-08 发布",
+   "take": "小尺寸飞行生物靠翅膀上下两帧＋身体轻微浮动；蛾与蝠共用一套运动逻辑只改剪影"
+  },
+  {
+   "name": "LPC beetle",
+   "url": "https://opengameart.org/content/lpc-beetle",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "单只甲虫的行走与攻击帧，可参考六足步态",
+   "take": "六足三点支撑交替、身体只上下起伏一格；攻击只抬前足与口器"
+  },
+  {
+   "name": "Moss on Rocks 96x96 Tilemap",
+   "url": "https://opengameart.org/content/moss-on-rocks-96x96-tilemap",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "大尺寸苔石地砖，CC-BY 4.0",
+   "take": "石头三段：顶亮、侧中间调、接缝压暗；苔藓只长朝上面和裂缝，不包边"
+  },
+  {
+   "name": "isometric plant pack",
+   "url": "https://opengameart.org/content/isometric-plant-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "光影"
+   ],
+   "what": "等距植物，两分辨率×三版光影（cloudy/shaded/no shadow）",
+   "take": "同一植物出三版光影整套替换，风格不跑；光影分版本做成资产"
+  },
+  {
+   "name": "Hilda32",
+   "url": "https://lospec.com/palette-list/hilda32",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "32 色暖棕橙金＋一小段青绿",
+   "take": "泥土树皮枯叶共用一条暖棕阶梯；青绿只给阴影和湿处"
+  },
+  {
+   "name": "Asian Autumn - Environment",
+   "url": "https://opengameart.org/content/asian-autumn-environment",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影",
+    "道具"
+   ],
+   "what": "东方秋景环境：地面、石灯笼、树、石桥、雾层、背景，含 SVG，CC-BY 3.0",
+   "take": "石灯笼三段明度就立住；雾是一整片半透明浅色不是颗粒"
+  },
+  {
+   "name": "Tiling Background Pack (Horizon)",
+   "url": "https://opengameart.org/content/tiling-background-pack-horizon",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "横向平铺背景层，含雾与远树，配套 Sky/Ground 包",
+   "take": "天、地平线装饰、地面分开出图，三层错速就是视差；雾从最前层薄薄压过去"
+  },
+  {
+   "name": "190+ Pixel Art Assets (Sci-fi & Forest)",
+   "url": "https://opengameart.org/content/190-pixel-art-assets-sci-fi-forest",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具"
+   ],
+   "what": "190 多个素材，森林为主，附 spritesheets 与 demo scene，CC0",
+   "take": "demo scene 直接示范同一批素材怎么摆成完整画面，看构图节奏比看单品有用"
+  },
+  {
+   "name": "Harvest",
+   "url": "https://lospec.com/palette-list/harvest",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "14 色暖秋＋冷灰蓝",
+   "take": "暖色占十格但冷色两格专门画阴影和远景，秋林不整片偏红"
+  },
+  {
+   "name": "Fish (DB32)",
+   "url": "https://opengameart.org/content/fish-db32",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "水"
+   ],
+   "what": "按真实物种画的像素鱼，海水淡水都有，统一 DB32 32 色",
+   "take": "真鱼靠体型比＋鳍位区分，同框内一眼分开；鳞光只两格亮色，暗部压深棕蓝"
+  },
+  {
+   "name": "Cute Pixel Animals",
+   "url": "https://opengameart.org/content/cute-pixel-animals",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "33 只小动物 9×9~37×37，附 4 倍放大版",
+   "take": "跨四倍尺寸看：小尺寸靠耳/尾/体型三样取两样就能认出"
+  },
+  {
+   "name": "Lotus Flowers",
+   "url": "https://opengameart.org/content/lotus-flowers",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "水"
+   ],
+   "what": "100 张程序生成荷花 512×512，透明底，CC0",
+   "take": "挑瓣数 5~7 的形态，像素化后只留两层花瓣＋花心亮点"
+  },
+  {
+   "name": "[LPC] bamboo, cave rocks, misc. objects",
+   "url": "https://opengameart.org/content/lpc-bamboo-cave-rocks-misc-objects",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "竹丛、洞穴岩石、灌木，含滴水岩石动画，大件 64×64 小件 16×16",
+   "take": "竹子按节画，每节左右一条亮暗竖线；物件分 64/16 两档不硬放大"
+  },
+  {
+   "name": "Horseshoe Crab and Coral",
+   "url": "https://opengameart.org/content/horseshoe-crab-and-coral",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "水"
+   ],
+   "what": "一只鲎加一组珊瑚，CC-BY 4.0",
+   "take": "甲壳是一整片硬壳＋中脊＋两侧提亮，腿藏壳下；珊瑚分叉末端提亮"
+  },
+  {
+   "name": "Coral Reef",
+   "url": "https://opengameart.org/content/coral-reef",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "场景",
+    "光影"
+   ],
+   "what": "水下珊瑚礁背景，CC-BY 4.0",
+   "take": "远景整片水色、中景珊瑚剪影、近景藻叶才有纹理；越远越蓝越少对比"
+  },
+  {
+   "name": "Assorted 32x32 creatures",
+   "url": "https://opengameart.org/content/assorted-32x32-creatures",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "一批 32×32 生物，每只最多 4 色，CC0",
+   "take": "4 色分配＝暗部＋主色＋亮面＋高光，先定剪影再上色"
+  },
+  {
+   "name": "[LPC] Beach / Desert",
+   "url": "https://opengameart.org/content/lpc-beach-desert",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具"
+   ],
+   "what": "沙滩沙漠物件：贝壳、仙人掌、枯树、骨头、沙堆",
+   "take": "贝壳只画三五条放射肋其余平色；枯树一根主干两三断枝，断口给一格亮面"
+  },
+  {
+   "name": "Dull Aquatic",
+   "url": "https://lospec.com/palette-list/dull-aquatic",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "水"
+   ],
+   "what": "10 色灰青水色",
+   "take": "水走灰青不走饱和蓝；蟹壳石头取最暗两格，最亮留给反光泡沫"
+  },
+  {
+   "name": "OGA Community Tileset: Nature",
+   "url": "https://opengameart.org/content/oga-community-tileset-nature",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "植物"
+   ],
+   "what": "社区合拼的 32×32 林地 tileset，需署名",
+   "take": "多作者能拼进同一套网格靠共享地面基准与过渡块；树按格切分不跨格"
+  },
+  {
+   "name": "Magic Cliffs Environment",
+   "url": "https://opengameart.org/content/magic-cliffs-environment",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "悬崖环境：可循环背景＋tileset＋分层 PNG＋PSD，CC0",
+   "take": "背景直接拆远山/中景崖体/近景植被三张；循环靠左右两端高度对齐"
+  },
+  {
+   "name": "Platshrooms",
+   "url": "https://opengameart.org/content/platshrooms",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "蘑菇森林平台块，只用 DawnBringer 32 色，CC0",
+   "take": "32 色也能分前后层次，靠明度不靠色相；蘑菇形状语言统一（宽扁顶＋收窄柄）"
+  },
+  {
+   "name": "Misc. Dark Fantasy Scenery Sprites",
+   "url": "https://opengameart.org/content/misc-dark-fantasy-scenery-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "光影"
+   ],
+   "what": "暗黑场景道具：石像鬼、水晶球、酒杯、可调长度锁链",
+   "take": "链条按节做可拼单元＋末端配件单做，一根链子能变很多形态"
+  },
+  {
+   "name": "Daifuku Delights 24",
+   "url": "https://lospec.com/palette-list/daifuku-delights-24",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "24 色柔和粉紫＋暖米",
+   "take": "粉紫四级递减中间不跳色；暖米压底做地面，冷暖一碰就有傍晚味"
+  },
+  {
+   "name": "16x16 Animated Turtle",
+   "url": "https://opengameart.org/content/16x16-animated-turtle",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "16×16 动画海龟，CC0",
+   "take": "壳占整体三分之二，头四鳍各 2~3 像素；动作靠整体位移＋鳍两帧摆动"
+  },
+  {
+   "name": "Horseshoe Crab Topdown Sprites",
+   "url": "https://opengameart.org/content/horseshoe-crab-topdown-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "道具"
+   ],
+   "what": "俯视鲎，四种表面变体，身体拆成头胸甲/下段/尾节等零件",
+   "take": "同形体换表面纹（藤壶点/海草覆盖）就是四个个体；俯视甲壳类靠中轴加对称体节线"
+  },
+  {
+   "name": "Dancing Seaweed",
+   "url": "https://opengameart.org/content/dancing-seaweed",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "植物",
+    "动画"
+   ],
+   "what": "会摆动的海草动画",
+   "take": "摆动是每节相位后错，波从根传到梢；根固定梢部幅度最大"
+  },
+  {
+   "name": "Primary Jellies",
+   "url": "https://opengameart.org/content/primary-jellies",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "动物",
+    "动画"
+   ],
+   "what": "基础水母包＋猎物小生物＋可选音效",
+   "take": "半透明靠隔格留空而不是 alpha；伞盖只外缘一圈亮像素"
+  },
+  {
+   "name": "Seafoam",
+   "url": "https://lospec.com/palette-list/seafoam",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "水"
+   ],
+   "what": "8 色：暗紫、深青、青绿、浅青、米白、沙色、灰紫、紫",
+   "take": "八色覆盖水下全部层次；深浅两格紫专压水下阴影，比黑透气"
+  },
+  {
+   "name": "Butterflies",
+   "url": "https://opengameart.org/content/butterflies",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "9 种真实蝴蝶的像素画，CC-BY 3.0",
+   "take": "蝴蝶靠翅形轮廓＋翅面两块图案；画一半镜像；翅缘压一圈暗色收住亮面"
+  },
+  {
+   "name": "LPC Animated Water and Waterfalls",
+   "url": "https://opengameart.org/content/lpc-animated-water-and-waterfalls",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "场景",
+    "光影"
+   ],
+   "what": "半透明水 tile＋瀑布动画，三套波光效果",
+   "take": "水做成透明层叠在石头沙地上；三套波光错开播就看不出循环"
+  },
+  {
+   "name": "[LPC] Flower grow cycle",
+   "url": "https://opengameart.org/content/lpc-flower-grow-cycle",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "动画"
+   ],
+   "what": "一朵花的整套生长帧，CC-BY 3.0",
+   "take": "生长按阶段走不按缩放；每帧都从地面同一点长起"
+  },
+  {
+   "name": "Berry Garden",
+   "url": "https://opengameart.org/content/berry-garden",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "道具"
+   ],
+   "what": "16×16 浆果花园，作者自测调色板用",
+   "take": "整张压在一个调色板里滚，红绿褐不打架；地块疏-密-疏排布"
+  },
+  {
+   "name": "Verdant Valley",
+   "url": "https://lospec.com/palette-list/verdant-valley",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "24 色暖红棕→金与冷青→深墨绿＋紫",
+   "take": "一条梯度覆盖全天光；阴影落深墨绿深紫不用黑"
+  },
+  {
+   "name": "Classical Temple Tiles",
+   "url": "https://opengameart.org/content/classical-temple-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具"
+   ],
+   "what": "16×16 帕特农式神庙，完好与残破两版",
+   "take": "三像素一柱＋柱间留空＝列柱节奏；残破只打断顶部柱列加两块碎石"
+  },
+  {
+   "name": "[LPC] Medieval Village Decorations",
+   "url": "https://opengameart.org/content/lpc-medieval-village-decorations",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "场景"
+   ],
+   "what": "中世纪小镇装饰：墓地、雕像、招牌、灯、旗、市集、围栏，含 Tiled tsx",
+   "take": "按功能分组不按物件分组；全场只有灯和旗用高饱和暖色点题"
+  },
+  {
+   "name": "Animated Snake",
+   "url": "https://opengameart.org/content/animated-snake",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "一条蛇五套动画：待机/示意/爬行/攻击/死亡，CC-BY 3.0",
+   "take": "软体移动靠身体 S 形错位、波形相位后移；示意是抬头定住两帧"
+  },
+  {
+   "name": "Foliage Pack (100x)",
+   "url": "https://opengameart.org/content/foliage-pack-100x",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "Kenney 的树与植被，四季／多风格／多尺寸＋矢量源",
+   "take": "同骨架（干/枝/冠）只换叶团颜色密度就换季；同款小号直接当远景"
+  },
+  {
+   "name": "Hortensia Diamond",
+   "url": "https://lospec.com/palette-list/hortensia-diamond",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "8 色冷调暮色：深紫→灰蓝→蓝紫→紫→淡紫→丁香→粉＋冰蓝",
+   "take": "夜景不靠提亮而靠粉与冰蓝两格亮点；适合月下、薄雾、雨后反光"
+  },
+  {
+   "name": "Coral 4",
+   "url": "https://lospec.com/palette-list/coral-4",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "动物"
+   ],
+   "what": "4 色：#ffd0a4 桃、#f4949c 玫、#7c9aac 蓝灰、#68518a 紫",
+   "take": "四个色就能画完一只小角色"
+  },
+  {
+   "name": "Pond Pals Art Pack",
+   "url": "https://opengameart.org/content/pond-pals-art-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "水",
+    "场景"
+   ],
+   "what": "16×16 池塘动物：鹅、鸭、龟，＋配套地砖，OGA-BY 4.0",
+   "take": "水鸟靠颈长/体圆/喙向三件事分种；同网格摆放比例天然统一"
+  },
+  {
+   "name": "Pixel Art Lake Assets",
+   "url": "https://opengameart.org/content/pixel-art-lake-assets",
+   "source": "OpenGameArt",
+   "tags": [
+    "水",
+    "道具",
+    "动画"
+   ],
+   "what": "湖面素材：动画小船、漂浮杂物（水瓶/口罩/拖鞋/外卖盒/轮胎）、树枝与涟漪",
+   "take": "漂浮物只画顶面受光＋一条贴水线；涟漪两帧同心细线宽 1 像素"
+  },
+  {
+   "name": "16x16 Duck",
+   "url": "https://opengameart.org/content/16x16-duck",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "16×16 动画鸭",
+   "take": "水鸟移动身体几乎不动，靠尾摆与头点两帧循环"
+  },
+  {
+   "name": "candles, oil lamp and eye with varied stands",
+   "url": "https://opengameart.org/content/candles-oil-lamp-and-eye-with-varied-stands",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "光影"
+   ],
+   "what": "蜡烛/油灯/眼睛，8 底座×8 顶部＝64 种组合",
+   "take": "道具拆底座层＋顶部层做组合；火光只两三像素，靠一圈暖晕暗示"
+  },
+  {
+   "name": "Aragon16",
+   "url": "https://lospec.com/palette-list/aragon16",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "16 色：米白、嫩绿到墨绿、灰蓝到蓝紫、暖棕三格",
+   "take": "草与水共用一条明度，池塘/岸边/倒影一个调子；暖棕专给泥土木头湿石"
+  },
+  {
+   "name": "[LPC] House interior and decorations",
+   "url": "https://opengameart.org/content/lpc-house-interior-and-decorations",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "场景"
+   ],
+   "what": "室内家具：柜子、床、厨房设备，柜体与柜顶可互换，炉火带动画",
+   "take": "家具拆成柜体＋柜顶两层可换，一件变多件；高家具用 32×64/32×96 竖长格更省图"
+  },
+  {
+   "name": "Various Containers",
+   "url": "https://opengameart.org/content/various-containers",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具"
+   ],
+   "what": "16×16 桶、鼎、5 种木箱、陶罐、大茶壶，Arne16 调色板",
+   "take": "容器靠口沿/腰身/底足三特征区分；同色板下木箱只靠横板条数量分大小"
+  },
+  {
+   "name": "[LPC] Misc tile atlas",
+   "url": "https://opengameart.org/content/lpc-misc-tile-atlas-interior-exterior-trees-bridges-furniture",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具"
+   ],
+   "what": "室内外杂项图集：树、桥、塔楼、家具，改自 LPC，CC-BY-SA 3.0",
+   "take": "桥拱用砖缝错位表现石砌；建筑拆成塔身/台阶/拱券可拼件"
+  },
+  {
+   "name": "LPC style farm animals",
+   "url": "https://opengameart.org/content/lpc-style-farm-animals",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "家畜：鸡、羊、猪、牛、羊驼，每种都有走与吃两套动画",
+   "take": "吃草用「前进帧正放→倒放」省一半帧；家畜靠体型和颈部角度分种"
+  },
+  {
+   "name": "Mazzical 20",
+   "url": "https://lospec.com/palette-list/mazzical-20",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "20 色：暖橙木色＋青蓝＋嫩绿＋深褐",
+   "take": "木器走 #e3aa71→#ab9682 暖褐阶梯；室内暗部用 #544540/#1f1718 不发灰；青留给窗外光"
+  },
+  {
+   "name": "Fog Animation",
+   "url": "https://opengameart.org/content/fog-animation",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影",
+    "动画"
+   ],
+   "what": "640×480 可平铺雾/云动画，40 帧 @150ms，CC0",
+   "take": "雾是大块低对比明暗缓慢推移，不做颗粒；叠两层不同速度就有活雾"
+  },
+  {
+   "name": "2D Modified Dark Forest Tileset",
+   "url": "https://opengameart.org/content/2d-modified-dark-forest-tileset",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影",
+    "植物"
+   ],
+   "what": "改自 Redshrike 的暗森林 tileset，树冠外缘能融进纯黑背景",
+   "take": "树冠外缘渐隐到黑，不是贴在黑上——黑底画面的关键做法"
+  },
+  {
+   "name": "Backdrops for story and level (Ardentryst)",
+   "url": "https://opengameart.org/content/backdrops-for-story-and-level-ardentryst",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "手绘风 RPG 背景与故事插图，640×480，CC-BY 3.0",
+   "take": "故事图单一焦点＋大面积留白，文字才压得住；远山低饱和、近景略暖"
+  },
+  {
+   "name": "RP Destiny - Sprites and Tilesets",
+   "url": "https://opengameart.org/content/rp-destiny-sprites-and-tilesets",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "道具",
+    "动物"
+   ],
+   "what": "RPG 角色 sprite 与多套 tileset，CC-BY 3.0",
+   "take": "同一套角色配多族地砖（草/沙/雪），换地图只换地砖，风格才连续"
+  },
+  {
+   "name": "Sotc12",
+   "url": "https://lospec.com/palette-list/sotc12",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "12 色灰绿雾感：深墨绿→灰绿→米白",
+   "take": "整幅压在灰绿区间，只留 3 格米白提气；阴影用 #293425 不用黑"
+  },
+  {
+   "name": "Particle Pack (80+ sprites)",
+   "url": "https://opengameart.org/content/particle-pack-80-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影",
+    "动画",
+    "道具"
+   ],
+   "what": "80+ 粒子与光斑贴图：火、烟、魔法、心、火花、电，含 light cookies，CC0",
+   "take": "光效做成可叠小贴图而不是画进场景；火光＝一张光斑＋两帧抖动；黑背景上最见效"
+  },
+  {
+   "name": "Bamboo Tiles",
+   "url": "https://opengameart.org/content/bamboo-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "32×32 竹林 tiles，中列可无缝重复成密竹林，叶子按 autotile 排",
+   "take": "一列可重复竹竿＋换色换粗细造景深；叶片用 autotile 边角拼大片不重复"
+  },
+  {
+   "name": "Forest Background",
+   "url": "https://opengameart.org/content/forest-background",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影",
+    "植物"
+   ],
+   "what": "ansimuz 分层无缝森林背景，附 PSD 与分离图层",
+   "take": "层数固定为远树/中树/近树/地面，各层独立循环错速即视差；近景整块压黑配黑背景"
+  },
+  {
+   "name": "kofun-friends",
+   "url": "https://github.com/hjosugi/kofun-friends",
+   "source": "GitHub",
+   "tags": [
+    "动物",
+    "道具",
+    "动画"
+   ],
+   "what": "埴轮小人＋土鸡像素角色集：动作、表情、图标、背景、光标，0BSD",
+   "take": "陶偶造型语言：头大身短、轮廓圆、只用三四色；表情靠眼睛位置变，身体不动"
+  },
+  {
+   "name": "Homey Honey-12",
+   "url": "https://lospec.com/palette-list/homey-honey-12",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "12 色蜂蜜暖调：深棕、赭石、琥珀、赤陶、灰青、橄榄",
+   "take": "暖光房间用琥珀打主光、赤陶压过渡；青灰两格留给窗影和陶器冷反光"
+  },
+  {
+   "name": "Cat & Dog - Free Sprites",
+   "url": "https://opengameart.org/content/cat-dog-free-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "猫与狗两个角色，各有 8 套动画状态，独立 PNG 序列",
+   "take": "8 套动作共用同一骨架与配色只改姿态；尾巴和耳朵是情绪载体"
+  },
+  {
+   "name": "The Dusk Tile Set",
+   "url": "https://opengameart.org/content/the-dusk-tile-set",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "16-bit 黄昏调地砖，CC-BY 4.0",
+   "take": "黄昏不是加橙滤镜：整体固有色往紫移一档、最亮格压暗，阴影偏紫"
+  },
+  {
+   "name": "gb funky fauna",
+   "url": "https://opengameart.org/content/gb-funky-fauna",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "16×16 GameBoy 四色动物：甲虫、狐、鼠、猫、狗、蛙、鸟、松鼠，CC0",
+   "take": "四色下靠图案不靠颜色分种：狐狸尖耳大尾、鼠长尾、蛙蹲姿——限色辨识练习"
+  },
+  {
+   "name": "[LPC] Signposts, graves, line cloths and scare crow",
+   "url": "https://opengameart.org/content/lpc-signposts-graves-line-cloths-and-scare-crow",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "场景"
+   ],
+   "what": "路牌、墓碑、晾衣绳、稻草人地砖",
+   "take": "竖立物共用一根柱子骨架只换顶部，一套柱子出十种道具；稻草人＝十字架＋两团草＋斗笠"
+  },
+  {
+   "name": "magicolor 16",
+   "url": "https://lospec.com/palette-list/magicolor-16",
+   "source": "Lospec",
+   "tags": [
+    "调色板"
+   ],
+   "what": "16 色均衡版：深棕黑、暗红、砖红、橘、橄榄绿、青灰、米白、亮黄绿",
+   "take": "红-橘-褐一条暖阶＋绿-青一条冷阶，两阶在中间米白处交汇，动物与自然场景通吃"
+  },
+  {
+   "name": "Squirrels",
+   "url": "https://opengameart.org/content/squirrels",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "基于 SunnyLand Woods 改出的一批松鼠变体（小体型、长颈等），CC0，均为 idle 首帧",
+   "take": "角色家族靠改比例不改细节扩列：拉长颈、缩小体型即成新角色，风格天然统一"
+  },
+  {
+   "name": "Pixel Squirrel",
+   "url": "https://opengameart.org/content/pixel-squirrel",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "52×52 侧视松鼠，5 帧动画",
+   "take": "松鼠辨识在「大尾弧线＋前爪抱」；尾巴滞后一帧摆，蓬松感就出来"
+  },
+  {
+   "name": "Dragonfly",
+   "url": "https://opengameart.org/content/dragonfly",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "蜻蜓素材，含 PNG/SVG/AI/EPS/PSD 与三档尺寸",
+   "take": "蜻蜓＝细长腹＋四翅 X 形；翅膀画两对细长条中间留空，飞起来才透明"
+  },
+  {
+   "name": "SunnyLand Woods",
+   "url": "https://opengameart.org/content/sunnyland-woods",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影",
+    "植物"
+   ],
+   "what": "树林平台包：3 层视差背景＋16×16 tileset＋6 件道具＋角色与敌人动画",
+   "take": "可走层/装饰层/背景层分开出图；六件道具就够撑一个场景，不必堆量"
+  },
+  {
+   "name": "Brazilian Afternoon",
+   "url": "https://lospec.com/palette-list/brazilian-afternoon",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "暖午后调：#e8d5ae 奶油 → #e1c074 金 → #d49d56 → #b58057 → #925a3e 褐，配 #699254 绿与 #cee6e8 冰蓝",
+   "take": "暖光走金橙、阴影走青蓝，两者硬分界不渐变；最亮的白只留给高光点"
+  },
+  {
+   "name": "Plant Tileset",
+   "url": "https://opengameart.org/content/plant-tileset",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "给青蛙视角做的大型植物：花、叶、茎，可当巨型花草",
+   "take": "小角色视角把植物做巨：茎-叶-花三段独立可拼；前景大叶压边造强近实远虚"
+  },
+  {
+   "name": "Drawing Jungle Vines",
+   "url": "https://opengameart.org/content/drawing-jungle-vines",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "9 张手绘丛林藤蔓，透明底，部分可横向平铺，CC0",
+   "take": "藤蔓＝一条主藤曲线＋侧枝叶簇交替；轮廓用深一档同色勾不描黑"
+  },
+  {
+   "name": "2D Trees",
+   "url": "https://opengameart.org/content/2d-trees",
+   "source": "OpenGameArt",
+   "tags": [
+    "植物",
+    "场景"
+   ],
+   "what": "树、灌木、泥土，按季节出多版",
+   "take": "树干只两色（亮面/暗面）；树冠用色块组团不描叶"
+  },
+  {
+   "name": "ents",
+   "url": "https://opengameart.org/content/ents",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "植物",
+    "动画"
+   ],
+   "what": "树人角色：棕树妖与绿藤妖，四方向行走/投掷＋死亡帧",
+   "take": "树干当身体、树冠当头发；四方向＋投掷＋死亡三套帧是「会走的树」标准配置"
+  },
+  {
+   "name": "Autumn Decay",
+   "url": "https://lospec.com/palette-list/autumn-decay",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "6 色：#313638 灰黑、#574729 深褐、#975330 陶、#c57938 橙、#ffad3b 亮橙、#ffe596 米黄",
+   "take": "六色里四格暖两格冷灰，专做逆光树影；亮橙只点光源处"
+  }
+ ],
+ "tags": {
+  "光影": [
+   "pixelfx",
+   "Sodium",
+   "Star-Office-UI",
+   "Mountain at Dusk Background",
+   "Punolite Streetlight",
+   "Source of Mana",
+   "golden-sunset",
+   "Fairydust 8",
+   "Pixel-Gem-assets",
+   "Wheat Field",
+   "Sunny Land",
+   "Underwater Diving Pack",
+   "Summers Past-16",
+   "[LPC] Rain animation",
+   "Moonlight 15",
+   "Flight of The Cute Moth - Graphics",
+   "Moss on Rocks 96x96 Tilemap",
+   "isometric plant pack",
+   "Asian Autumn - Environment",
+   "Tiling Background Pack (Horizon)",
+   "Harvest",
+   "Coral Reef",
+   "Magic Cliffs Environment",
+   "Misc. Dark Fantasy Scenery Sprites",
+   "LPC Animated Water and Waterfalls",
+   "Hortensia Diamond",
+   "candles, oil lamp and eye with varied stands",
+   "Fog Animation",
+   "2D Modified Dark Forest Tileset",
+   "Backdrops for story and level (Ardentryst)",
+   "Sotc12",
+   "Particle Pack (80+ sprites)",
+   "Forest Background",
+   "The Dusk Tile Set",
+   "SunnyLand Woods",
+   "Brazilian Afternoon",
+   "Autumn Decay"
+  ],
+  "动画": [
+   "pixelfx",
+   "[LPC] Birds",
+   "Ambient Pixel Art Insects",
+   "Sunny Land",
+   "Animated Pixel Slug",
+   "[LPC] Rain animation",
+   "Rain Animation",
+   "Splash Effect 32x32",
+   "water splash",
+   "Flight of The Cute Moth - Graphics",
+   "LPC beetle",
+   "16x16 Animated Turtle",
+   "Dancing Seaweed",
+   "Primary Jellies",
+   "[LPC] Flower grow cycle",
+   "Animated Snake",
+   "Pixel Art Lake Assets",
+   "16x16 Duck",
+   "LPC style farm animals",
+   "Fog Animation",
+   "Particle Pack (80+ sprites)",
+   "kofun-friends",
+   "Cat & Dog - Free Sprites",
+   "Squirrels",
+   "Pixel Squirrel",
+   "ents"
+  ],
+  "工具": [
+   "pixelfx"
+  ],
+  "水": [
+   "jumpy",
+   "Source of Mana",
+   "Underwater Diving Pack",
+   "Muckety Mudskipper",
+   "[LPC] Rain animation",
+   "Rain Animation",
+   "Splash Effect 32x32",
+   "water splash",
+   "Moonlight 15",
+   "Benten Pond",
+   "Fish (DB32)",
+   "Lotus Flowers",
+   "Horseshoe Crab and Coral",
+   "Coral Reef",
+   "Dull Aquatic",
+   "Dancing Seaweed",
+   "Primary Jellies",
+   "Seafoam",
+   "LPC Animated Water and Waterfalls",
+   "Pond Pals Art Pack",
+   "Pixel Art Lake Assets"
+  ],
+  "场景": [
+   "jumpy",
+   "Star-Office-UI",
+   "Mountain at Dusk Background",
+   "Shroomfall assets",
+   "Whispers of Avalon: Grassland Tileset",
+   "Source of Mana",
+   "pixel_adventure",
+   "Zelda-like tilesets and sprites",
+   "The Field of the Floating Islands",
+   "Sunny Land",
+   "Underwater Diving Pack",
+   "Tree Collection v2.6",
+   "Moss on Rocks 96x96 Tilemap",
+   "Asian Autumn - Environment",
+   "Tiling Background Pack (Horizon)",
+   "190+ Pixel Art Assets (Sci-fi & Forest)",
+   "[LPC] bamboo, cave rocks, misc. objects",
+   "Coral Reef",
+   "[LPC] Beach / Desert",
+   "OGA Community Tileset: Nature",
+   "Magic Cliffs Environment",
+   "Platshrooms",
+   "LPC Animated Water and Waterfalls",
+   "Classical Temple Tiles",
+   "[LPC] Medieval Village Decorations",
+   "Foliage Pack (100x)",
+   "Pond Pals Art Pack",
+   "[LPC] House interior and decorations",
+   "[LPC] Misc tile atlas",
+   "2D Modified Dark Forest Tileset",
+   "Backdrops for story and level (Ardentryst)",
+   "RP Destiny - Sprites and Tilesets",
+   "Bamboo Tiles",
+   "Forest Background",
+   "The Dusk Tile Set",
+   "[LPC] Signposts, graves, line cloths and scare crow",
+   "SunnyLand Woods",
+   "Plant Tileset",
+   "Drawing Jungle Vines",
+   "2D Trees"
+  ],
+  "动物": [
+   "jumpy",
+   "Tiny Creatures",
+   "Shroomfall assets",
+   "pixel_adventure",
+   "Snail Mail",
+   "[LPC] Birds",
+   "16x16 Pigeon, Shrimp, Bee, Snail Pack",
+   "Ambient Pixel Art Insects",
+   "Animated Pixel Slug",
+   "Cute forest pixel art kit 32x32",
+   "Muckety Mudskipper",
+   "Flight of The Cute Moth - Graphics",
+   "LPC beetle",
+   "Fish (DB32)",
+   "Cute Pixel Animals",
+   "Horseshoe Crab and Coral",
+   "Assorted 32x32 creatures",
+   "16x16 Animated Turtle",
+   "Horseshoe Crab Topdown Sprites",
+   "Primary Jellies",
+   "Butterflies",
+   "Animated Snake",
+   "Coral 4",
+   "Pond Pals Art Pack",
+   "16x16 Duck",
+   "LPC style farm animals",
+   "RP Destiny - Sprites and Tilesets",
+   "kofun-friends",
+   "Cat & Dog - Free Sprites",
+   "gb funky fauna",
+   "Squirrels",
+   "Pixel Squirrel",
+   "Dragonfly",
+   "ents"
+  ],
+  "轮廓": [
+   "Tiny Creatures",
+   "16x16 Pigeon, Shrimp, Bee, Snail Pack",
+   "Cute Pixel Animals",
+   "Assorted 32x32 creatures",
+   "Butterflies",
+   "gb funky fauna",
+   "Dragonfly"
+  ],
+  "调色板": [
+   "Sodium",
+   "Soft and Cat",
+   "The Last Autumn",
+   "Punolite Streetlight",
+   "golden-sunset",
+   "Snail Mail",
+   "Fairydust 8",
+   "Wheat Field",
+   "Summers Past-16",
+   "Moonlight 15",
+   "Benten Pond",
+   "Hilda32",
+   "Harvest",
+   "Dull Aquatic",
+   "Daifuku Delights 24",
+   "Seafoam",
+   "Verdant Valley",
+   "Hortensia Diamond",
+   "Coral 4",
+   "Aragon16",
+   "Mazzical 20",
+   "Sotc12",
+   "Homey Honey-12",
+   "magicolor 16",
+   "Brazilian Afternoon",
+   "Autumn Decay"
+  ],
+  "道具": [
+   "Star-Office-UI",
+   "Shroomfall assets",
+   "pixel_adventure",
+   "Zelda-like tilesets and sprites",
+   "pixel-vault / pixel-plants",
+   "Pixel-Gem-assets",
+   "[LPC] Flowers / Plants / Fungi / Wood",
+   "Cute forest pixel art kit 32x32",
+   "Asian Autumn - Environment",
+   "190+ Pixel Art Assets (Sci-fi & Forest)",
+   "[LPC] Beach / Desert",
+   "Misc. Dark Fantasy Scenery Sprites",
+   "Horseshoe Crab Topdown Sprites",
+   "Berry Garden",
+   "Classical Temple Tiles",
+   "[LPC] Medieval Village Decorations",
+   "Pixel Art Lake Assets",
+   "candles, oil lamp and eye with varied stands",
+   "[LPC] House interior and decorations",
+   "Various Containers",
+   "[LPC] Misc tile atlas",
+   "RP Destiny - Sprites and Tilesets",
+   "Particle Pack (80+ sprites)",
+   "kofun-friends",
+   "[LPC] Signposts, graves, line cloths and scare crow"
+  ],
+  "植物": [
+   "Whispers of Avalon: Grassland Tileset",
+   "The Field of the Floating Islands",
+   "pixel-vault / pixel-plants",
+   "[LPC] Flowers / Plants / Fungi / Wood",
+   "Cute forest pixel art kit 32x32",
+   "Tree Collection v2.6",
+   "isometric plant pack",
+   "Lotus Flowers",
+   "[LPC] bamboo, cave rocks, misc. objects",
+   "OGA Community Tileset: Nature",
+   "Platshrooms",
+   "Dancing Seaweed",
+   "[LPC] Flower grow cycle",
+   "Berry Garden",
+   "Foliage Pack (100x)",
+   "2D Modified Dark Forest Tileset",
+   "Bamboo Tiles",
+   "Forest Background",
+   "SunnyLand Woods",
+   "Plant Tileset",
+   "Drawing Jungle Vines",
+   "2D Trees",
+   "ents"
+  ]
+ }
+}
