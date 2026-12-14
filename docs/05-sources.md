@@ -1,4 +1,4 @@
-# 素材索引（112 条）
+# 素材索引（117 条）
 
 外部像素素材的沉淀：每条只留「画的是什么 + 能借什么」，不抄素材本身，不存图片。
 全量结构化数据在 `docs/sources/index.json`，查询用 `tools/sources.py`。
@@ -21,6 +21,7 @@
 | 鱼 / 海马 / 扇贝 | Fish (DB32)、Coral Reef、Underwater Diving Pack、Seafoam | 真鱼靠体型比＋鳍位区分；水下远景整块灰蓝、越远越淡 |
 | 松鼠 | Squirrels、Pixel Squirrel、2D Trees | 大尾弧线＋前爪抱；尾巴滞后一帧摆才有蓬松感；家族靠改比例扩列 |
 | 刺猬 | Cute Pixel Animals、gb funky fauna | 刺有统一走向；小尺寸靠耳/尾/体型取两样 |
+| 猫头鹰 / 乌鸦 | Owl and Raven Sprites、Animal Pack Redux | 圆脸盘＋耳簇＋短翅是鸮；长喙长尾单色是鸦 |
 | 白鹭 / 水鸟 | LPC Birds、Pond Pals Art Pack、16x16 Duck | 长颈 S 形、腿细如线；水里移动身体几乎不动，尾摆头点两帧 |
 | 萤火虫 | pixelfx、Fairydust 8、Moonlight 15、Particle Pack | 各自错拍的短脉冲；核亮黄→外圈橙→最外近背景，三阶不羽化 |
 | 水母 | Primary Jellies、Coral Reef | 半透明靠隔格留空；伞盖只外缘一圈亮像素 |

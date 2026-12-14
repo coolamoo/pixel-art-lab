@@ -1,5 +1,5 @@
 {
- "count": 112,
+ "count": 117,
  "updated": "2026-12-01",
  "items": [
   {
@@ -1249,6 +1249,62 @@
    ],
    "what": "6 色：#313638 灰黑、#574729 深褐、#975330 陶、#c57938 橙、#ffad3b 亮橙、#ffe596 米黄",
    "take": "六色里四格暖两格冷灰，专做逆光树影；亮橙只点光源处"
+  },
+  {
+   "name": "Owl and Raven Sprites",
+   "url": "https://opengameart.org/content/owl-and-raven-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "动画"
+   ],
+   "what": "16×16 猫头鹰与乌鸦，含待机与飞行动画",
+   "take": "猫头鹰＝圆脸盘＋耳簇＋短翅；乌鸦＝长喙＋长尾＋一身单色；飞行三帧只动翅不动身"
+  },
+  {
+   "name": "Animal Pack Redux",
+   "url": "https://opengameart.org/content/animal-pack-redux",
+   "source": "OpenGameArt",
+   "tags": [
+    "动物",
+    "轮廓"
+   ],
+   "what": "Kenney 的 30 种动物 × 8 种风格（方/圆、有无描边、有无细节），CC0",
+   "take": "同一形体出八版＝风格对照实验；定风格时按矩阵比对，别一张张试"
+  },
+  {
+   "name": "32x32 RPG Tiles Forest",
+   "url": "https://opengameart.org/content/32x32-and-16x16-rpg-tiles-forest-and-some-interior-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "植物",
+    "光影"
+   ],
+   "what": "森林 32×32 tiles：草地、林下植被、树、崖壁，另有暗版与亮版两套",
+   "take": "同一套 tiles 出版本不同光照＝改光不重画；林下植被单独成块压在地面上才有层次"
+  },
+  {
+   "name": "Sunset Temple Tiles",
+   "url": "https://opengameart.org/content/sunset-temple-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景",
+    "光影"
+   ],
+   "what": "64×64 黄昏神庙 tileset＋视差背景，CC-BY 3.0",
+   "take": "黄昏＝天空三段渐层＋剪影前层；大格 tiles 让建筑轮廓更整"
+  },
+  {
+   "name": "Weird autumn",
+   "url": "https://lospec.com/palette-list/weird-autumn",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影"
+   ],
+   "what": "9 色：#0d1226 深蓝黑、#3d2e22 褐、#8b5121、#bf7329 橙、#d0934d 金、#c9bb9f 米",
+   "take": "暗部用深蓝不用黑；橙金只在中段，最亮是米灰不是白"
   }
  ],
  "tags": {
@@ -1289,7 +1345,10 @@
    "The Dusk Tile Set",
    "SunnyLand Woods",
    "Brazilian Afternoon",
-   "Autumn Decay"
+   "Autumn Decay",
+   "32x32 RPG Tiles Forest",
+   "Sunset Temple Tiles",
+   "Weird autumn"
   ],
   "动画": [
    "pixelfx",
@@ -1317,7 +1376,8 @@
    "Cat & Dog - Free Sprites",
    "Squirrels",
    "Pixel Squirrel",
-   "ents"
+   "ents",
+   "Owl and Raven Sprites"
   ],
   "工具": [
    "pixelfx"
@@ -1385,7 +1445,9 @@
    "SunnyLand Woods",
    "Plant Tileset",
    "Drawing Jungle Vines",
-   "2D Trees"
+   "2D Trees",
+   "32x32 RPG Tiles Forest",
+   "Sunset Temple Tiles"
   ],
   "动物": [
    "jumpy",
@@ -1421,7 +1483,9 @@
    "Squirrels",
    "Pixel Squirrel",
    "Dragonfly",
-   "ents"
+   "ents",
+   "Owl and Raven Sprites",
+   "Animal Pack Redux"
   ],
   "轮廓": [
    "Tiny Creatures",
@@ -1430,7 +1494,8 @@
    "Assorted 32x32 creatures",
    "Butterflies",
    "gb funky fauna",
-   "Dragonfly"
+   "Dragonfly",
+   "Animal Pack Redux"
   ],
   "调色板": [
    "Sodium",
@@ -1458,7 +1523,8 @@
    "Homey Honey-12",
    "magicolor 16",
    "Brazilian Afternoon",
-   "Autumn Decay"
+   "Autumn Decay",
+   "Weird autumn"
   ],
   "道具": [
    "Star-Office-UI",
@@ -1510,7 +1576,8 @@
    "Plant Tileset",
    "Drawing Jungle Vines",
    "2D Trees",
-   "ents"
+   "ents",
+   "32x32 RPG Tiles Forest"
   ]
  }
 }
