@@ -23,6 +23,7 @@
 | `docs/03-pitfalls.md` | 踩坑清单：每条都对应一次真实返工 |
 | `docs/04-tooling.md` | 工具：结构自检、无视觉反馈时的替代方案 |
 | `docs/creatures/` | **动物图鉴**：11 只角色各一档，结构/比例/配色/坑/资产 |
+| `docs/shanhai/` | **山海经底表**：391 条全量＋89 只可画池＋三项打分法＋20×20 卡面精灵规格 |
 | `docs/05-sources.md` | **素材索引**：112 条外部参考，按角色反查＋按题材分类 |
 | `tools/imgcheck.py` | 像素图自检：尺寸/留白/连通域/对称/混色 |
 | `tools/sources.py` | 素材索引查询：`python3 tools/sources.py 蜗牛` |

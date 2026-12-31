@@ -1,6 +1,6 @@
 {
- "count": 117,
- "updated": "2026-12-01",
+ "count": 148,
+ "updated": "2026-12-31",
  "items": [
   {
    "name": "pixelfx",
@@ -165,11 +165,16 @@
    "url": "https://opengameart.org/content/the-field-of-the-floating-islands",
    "source": "OpenGameArt",
    "tags": [
+    "16x16",
+    "CC0",
     "场景",
-    "植物"
+    "树",
+    "植物",
+    "水面",
+    "草地"
    ],
    "what": "16×16 浮空岛自然 tileset：岩石、树、水、雪",
-   "take": "岩石一块主体色＋左上高光＋右下压暗就出体积；水面只两三点亮像素当反光"
+   "take": "水面深蓝描边+浅蓝高光分层；树固定三色阶（黄绿亮部/深绿阴影/深色轮廓），可直接套到自家的远景压灰"
   },
   {
    "name": "golden-sunset",
@@ -667,11 +672,14 @@
    "url": "https://opengameart.org/content/misc-dark-fantasy-scenery-sprites",
    "source": "OpenGameArt",
    "tags": [
-    "道具",
-    "光影"
+    "CC0",
+    "光影",
+    "暗调",
+    "烛光",
+    "道具"
    ],
    "what": "暗黑场景道具：石像鬼、水晶球、酒杯、可调长度锁链",
-   "take": "链条按节做可拼单元＋末端配件单做，一根链子能变很多形态"
+   "take": "整体压成灰褐暗调，只在烛火处给一小片暖光；金属与木头用不同明暗步长区分质感"
   },
   {
    "name": "Daifuku Delights 24",
@@ -1305,6 +1313,403 @@
    ],
    "what": "9 色：#0d1226 深蓝黑、#3d2e22 褐、#8b5121、#bf7329 橙、#d0934d 金、#c9bb9f 米",
    "take": "暗部用深蓝不用黑；橙金只在中段，最亮是米灰不是白"
+  },
+  {
+   "name": "Classical Ruin Tiles",
+   "url": "https://opengameart.org/content/classical-ruin-tiles",
+   "source": "OpenGameArt",
+   "tags": [
+    "古建筑",
+    "场景道具",
+    "光影",
+    "CC0"
+   ],
+   "what": "surt 画的古神庙/遗迹瓦片：拱门、石墙、梯子、火把、宝箱、红果藤蔓",
+   "take": "暖沙色石材配亮蓝天空撞色；左上单一光源，硬边分块明暗，石材体积全靠色阶切块"
+  },
+  {
+   "name": "pixel art castle tileset",
+   "url": "https://opengameart.org/content/pixel-art-castle-tileset",
+   "source": "OpenGameArt",
+   "tags": [
+    "城堡",
+    "砖石",
+    "火光",
+    "CC0"
+   ],
+   "what": "rubberduck 的城堡内部瓦片：砖墙、阶梯、铁栅栏、火把",
+   "take": "暖棕红褐砖石+橙色火把光晕只覆盖近处一小圈，其余压暗，夜戏单光源打法"
+  },
+  {
+   "name": "Sweetie 16",
+   "url": "https://lospec.com/palette-list/sweetie-16",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "小动物",
+    "16色"
+   ],
+   "what": "GrafxKid 的 16 色明快高饱和调色板，偏可爱向",
+   "take": "限色练小动物 sprite：只用 16 色逼自己分主色/阴影/高光三档，避免中间调糊"
+  },
+  {
+   "name": "16x16 Animated Campfire",
+   "url": "https://opengameart.org/content/16x16-animated-campfire",
+   "source": "OpenGameArt",
+   "tags": [
+    "火",
+    "动效",
+    "暖光",
+    "16x16",
+    "CC0"
+   ],
+   "what": "krial 的 16x16 火堆循环动画",
+   "take": "黄-橙-红-暗红四档 + 底部深棕灰，中心高亮向外辐射衰减；画火只改 3-4 帧轮廓就能跳"
+  },
+  {
+   "name": "Open Pixel Platformer Tiles & Sprites",
+   "url": "https://opengameart.org/content/open-pixel-platformer-tiles-sprites",
+   "source": "OpenGameArt",
+   "tags": [
+    "丛林",
+    "青蛙",
+    "场景",
+    "构图",
+    "CC-BY"
+   ],
+   "what": "Hapiel 等的整套平台跳跃素材：丛林/洞穴/村庄，含青蛙、巨嘴鸟、营地、石制遗迹门",
+   "take": "深紫岩体 + 亮青天空的冷调高对比，草绿土棕石灰作中间层，只留旗帜宝箱一点暖色；mockup 用左右分区、上下分层排跳跃路径"
+  },
+  {
+   "name": "Objects for 16x16 tilesets",
+   "url": "https://opengameart.org/content/objects-for-16x16-tilesets",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "洞穴",
+    "暗调",
+    "CC-BY"
+   ],
+   "what": "Beast 的 16x16 物件：木桶木箱、骷髅堆、火把、洞穴地面、绯红小怪",
+   "take": "暗褐灰打底、深色描边压边；同屏多个道具靠统一明度带才不散"
+  },
+  {
+   "name": "Apollo",
+   "url": "https://lospec.com/palette-list/apollo",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "光影",
+    "氛围"
+   ],
+   "what": "AdamCYounis 的 46 色调色板，按色相分组、每组 6 档明度",
+   "take": "同一色相取 6 档做体积；暗部用 #090a14 #10141f 这类深蓝紫收边，不用纯黑"
+  },
+  {
+   "name": "Animated Wild Animals",
+   "url": "https://opengameart.org/content/animated-wild-animals",
+   "source": "OpenGameArt",
+   "tags": [
+    "小动物",
+    "动画",
+    "森林",
+    "CC0"
+   ],
+   "what": "ScratchIO 的鹿、熊、狼、狐狸、野猪、兔子动画集",
+   "take": "统一深色粗轮廓 + 大地色平涂 + 局部明暗块面；同套配色能覆盖一整群动物，风格不散"
+  },
+  {
+   "name": "Fox (Wolf Pack Rework)",
+   "url": "https://opengameart.org/content/fox-wolf-pack-rework",
+   "source": "OpenGameArt",
+   "tags": [
+    "狐狸",
+    "四方向",
+    "行走图",
+    "CC-BY"
+   ],
+   "what": "AntumDeluge 重制的 48x64 四方向狐狸行走图",
+   "take": "橙红主体 + 腹部尾尖提浅 + 耳尖腿部压深，单像素深色描边不做抗锯齿——小动物三视图可直接照这套明度分配"
+  },
+  {
+   "name": "Free isometric plants-pack",
+   "url": "https://opengameart.org/content/free-isometric-plants-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "花草",
+    "等距",
+    "植物",
+    "CC0"
+   ],
+   "what": "rubberduck 的等距植物包：松树、竹、棕榈、灌木、草丛、仙人掌",
+   "take": "限绿系三到四层明暗（深底/中间/亮部），统一右下地面投影，一屏多种植物也不乱"
+  },
+  {
+   "name": "PixelSRPG-Forge",
+   "url": "https://github.com/Huu-Yuu/PixelSRPG-Forge",
+   "source": "GitHub",
+   "tags": [
+    "素材库",
+    "角色",
+    "地形",
+    "特效"
+   ],
+   "what": "★524 的 SRPG 像素素材合集：角色、建筑、地形、特效、音效",
+   "take": "成套参考一次看齐规格与像素密度；仓库标 MIT，但素材原始出处需自查后再商用"
+  },
+  {
+   "name": "Perfectly Seamless Night Sky",
+   "url": "https://opengameart.org/content/perfectly-seamless-night-sky",
+   "source": "OpenGameArt",
+   "tags": [
+    "夜空",
+    "背景",
+    "无缝",
+    "CC0"
+   ],
+   "what": "LuminousDragonGames 的无缝夜空/星河背景瓦片，可平铺",
+   "take": "深色底 + 星点密度分层，暗部靠冷色不靠纯黑；做横移背景直接用"
+  },
+  {
+   "name": "Moon and Sea Pixel Art Background",
+   "url": "https://opengameart.org/content/moon-and-sea-pixel-art-background",
+   "source": "OpenGameArt",
+   "tags": [
+    "夜景",
+    "水面",
+    "视差",
+    "OGA-BY"
+   ],
+   "what": "CraftPix 的像素夜海背景：深蓝夜空、层云、月亮、水面横向反光条",
+   "take": "单一蓝色系拉出深浅：夜空底、中蓝云层、亮青月亮与横向反光条，远虚近亮"
+  },
+  {
+   "name": "Monsters of Nature | All Pack",
+   "url": "https://opengameart.org/content/monsters-of-nature-all-pack",
+   "source": "OpenGameArt",
+   "tags": [
+    "生物",
+    "季节",
+    "小怪物",
+    "2026新"
+   ],
+   "what": "qwerty2723（2026-10）的自然系/季节主题像素怪物合集",
+   "take": "把生物按季节配色分组；同一轮廓模板换配色就成新物种，适合小动物批量出图"
+  },
+  {
+   "name": "Resurrect 64",
+   "url": "https://lospec.com/palette-list/resurrect-64",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "64色",
+    "氛围"
+   ],
+   "what": "Kerrie Lake 的 64 色盘，色相覆盖全且过渡细腻",
+   "take": "做夜景/氛围图时可用它拉连续渐变，再回压到 16 色以内出成片"
+  },
+  {
+   "name": "Resource Pack 1",
+   "url": "https://opengameart.org/content/resource-pack-1",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "图标",
+    "材质",
+    "CC0"
+   ],
+   "what": "MELLE 的场景资源图标：石块石砖、银铁矿与金属锭、金矿、煤、生肉、浆果、蓝鱼、原木木板",
+   "take": "深棕红底统一整屏，低饱和暖灰衬高饱和金蓝红；左上主光+右下统一投影，金属做强高光、食物做柔光泽"
+  },
+  {
+   "name": "3 RPG enemy remixes",
+   "url": "https://opengameart.org/content/3-rpg-enemy-remixes",
+   "source": "OpenGameArt",
+   "tags": [
+    "鱼",
+    "怪物",
+    "轮廓",
+    "CC-BY"
+   ],
+   "what": "Redshrike 的深海系敌人：怪鱼、触须异形",
+   "take": "棕褐浑浊主色 + 深色描边勾锯齿状轮廓，眼睛和牙齿做唯一亮点——拟人化情绪靠这一个亮区就够"
+  },
+  {
+   "name": "Monkey Lad in Magical Planet",
+   "url": "https://opengameart.org/content/monkey-lad-in-magical-planet",
+   "source": "OpenGameArt",
+   "tags": [
+    "完整套件",
+    "平台跳跃",
+    "CC0"
+   ],
+   "what": "surt 的完整平台跳跃素材：猴子主角、小怪、金币、草地平台、岩土块、蓝天白云",
+   "take": "高饱和复古卡通配色，角色与平台靠明度差分离，同屏不打架"
+  },
+  {
+   "name": "Endesga 32",
+   "url": "https://lospec.com/palette-list/endesga-32",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "32色",
+    "火光"
+   ],
+   "what": "ENDESGA 的 32 色盘，红橙黄连续、青蓝成对",
+   "take": "一套 32 色撑整场；火光用红橙黄连续档推，青只留高光，不会脏"
+  },
+  {
+   "name": "Cherry Blossom Tree",
+   "url": "https://opengameart.org/content/cherry-blossom-tree",
+   "source": "OpenGameArt",
+   "tags": [
+    "花草",
+    "树",
+    "体积",
+    "CC0"
+   ],
+   "what": "pizzaman19 的 32x32 比例樱花树，带明暗上色",
+   "take": "冠部三档紫 + 树干三档黄褐，左亮右暗划块，内部撒深色像素点当纹理繁密感"
+  },
+  {
+   "name": "Bunji Cottontale",
+   "url": "https://opengameart.org/content/bunji-cottontale-0",
+   "source": "OpenGameArt",
+   "tags": [
+    "小动物",
+    "兔子",
+    "16x16",
+    "CC0"
+   ],
+   "what": "biodegradableguy（2025）的 16x16 平台套件：拟人兔主角、黑色小怪、树干、天空与远景、锯齿地面",
+   "take": "无渐变高饱和大色块 + 统一深色描边，角色靠紫／青绿／橙区分身份，一眼可辨"
+  },
+  {
+   "name": "isometric crystals",
+   "url": "https://opengameart.org/content/isometric-crystals",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景道具",
+    "晶体",
+    "等距",
+    "CC0"
+   ],
+   "what": "rubberduck 的等距水晶/矿晶件，64x32 与 128x64 两档",
+   "take": "晶体只留两到三面受光，亮面靠高饱和、暗面靠同色系压深，切面边缘留一条最亮线"
+  },
+  {
+   "name": "Vinik24",
+   "url": "https://lospec.com/palette-list/vinik24",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "低饱和",
+    "氛围"
+   ],
+   "what": "Vinik 的 24 色低饱和盘：灰蓝、灰绿、灰粉紫成组",
+   "take": "整体压低饱和做旧，亮部用 #c5ccb8 米灰提，粉紫只做一点暖点缀，夜景不闷"
+  },
+  {
+   "name": "Mushroom Village tileset",
+   "url": "https://opengameart.org/content/mushroom-village-tileset",
+   "source": "OpenGameArt",
+   "tags": [
+    "场景道具",
+    "村庄",
+    "16x16",
+    "CC0"
+   ],
+   "what": "NettySvit 的 16x16 俯视蘑菇村庄：蘑菇屋、石墙石阶石板路、木栅栏木箱、小井、树与水岸",
+   "take": "青绿打底，点缀紫灰与暖黄、红蓝紫；靠深色描边+投影+亮部高光分层，同类物件共用一套明度带"
+  },
+  {
+   "name": "Lighthouse Background",
+   "url": "https://opengameart.org/content/lighthouse-background",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影氛围",
+    "夜景",
+    "背景",
+    "CC0"
+   ],
+   "what": "andersen 的灯塔夜景：深蓝夜空与海面、淡紫月晕、米白云层、暖黄窗光与光束、深褐岩崖前景",
+   "take": "冷底暖点：暖黄只出现在窗与光束两处；前景岩崖压最暗，中景海面提亮，远景靠月晕虚掉"
+  },
+  {
+   "name": "2D trees and leaf textures 64x",
+   "url": "https://opengameart.org/content/2d-trees-and-leaf-textures-64x",
+   "source": "OpenGameArt",
+   "tags": [
+    "花草",
+    "树",
+    "64x64",
+    "CC0"
+   ],
+   "what": "FacadeGaikan 的 64x64 树与叶纹理素材（松树等）",
+   "take": "树冠按团块分组上明暗，不逐叶点细节；远景树只留两到三档色阶，天然符合近实远虚"
+  },
+  {
+   "name": "Monsterboy in Wonder World mockup assets",
+   "url": "https://opengameart.org/content/monsterboy-in-wonder-world-mockup-assets",
+   "source": "OpenGameArt",
+   "tags": [
+    "小动物",
+    "怪物",
+    "复古",
+    "CC0"
+   ],
+   "what": "surt 的奇幻平台 mockup 素材：骑士、飞虫、火焰、砖墙地面、梯子、水池，另含蝙蝠、蜗牛、史莱姆等小怪",
+   "take": "高对比复古配色（绿红蓝+暗灰），主体统一深色描边、背景砖块降低饱和，角色一眼跳出"
+  },
+  {
+   "name": "Forest Monsters",
+   "url": "https://opengameart.org/content/forest-monsters",
+   "source": "OpenGameArt",
+   "tags": [
+    "生物",
+    "怪物",
+    "动画",
+    "CC-BY"
+   ],
+   "what": "Calciumtrice 的森林怪物：眼球、蠕虫、食人植物等，带走路/攻击动画",
+   "take": "每只只用一条高饱和主色 + 同色系两档明暗，统一深色勾边并保留锯齿，成群也不花"
+  },
+  {
+   "name": "Smoke Aura",
+   "url": "https://opengameart.org/content/smoke-aura",
+   "source": "OpenGameArt",
+   "tags": [
+    "光影",
+    "烟雾",
+    "特效",
+    "CC0"
+   ],
+   "what": "Beast 的烟雾/光环循环特效，可叠火焰、暗气、酸雾",
+   "take": "中心纯白→外圈半透明灰的放射状弥散，别做颗粒；黑底或暗底最见效，适合卡面氛围"
+  },
+  {
+   "name": "Tent",
+   "url": "https://opengameart.org/content/tent-3",
+   "source": "OpenGameArt",
+   "tags": [
+    "道具",
+    "营地",
+    "CC-BY"
+   ],
+   "what": "xhunterko 等人的像素帐篷道具，可换色",
+   "take": "浅米黄布面 + 深棕描边，亮部只压在顶棚中上，底部与两侧压暗，小道具也能立住体积"
+  },
+  {
+   "name": "Nyx8",
+   "url": "https://lospec.com/palette-list/nyx8",
+   "source": "Lospec",
+   "tags": [
+    "调色板",
+    "夜景",
+    "8色"
+   ],
+   "what": "8 色夜色盘：深蓝 #08141e→#20394f，配米肤 #f6d6bd 与灰褐",
+   "take": "8 色就够画夜戏：三个深蓝做环境，米与灰褐只给照亮的一小块，暗部不靠纯黑"
   }
  ],
  "tags": {
