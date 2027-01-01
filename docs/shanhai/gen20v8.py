@@ -87,6 +87,21 @@ def legs(g, xs, c, cs, top=15, bottom=17, foot=18):
         put(g, x0, foot, cs)
 
 
+def quad_legs(g, xs, c, cs, top=15, bottom=17, foot=18):
+    """四足：前后各一对，远侧（第 2、3 条）压暗一档。"""
+    for i, x in enumerate(xs):
+        near = i in (0, 3)
+        rect(g, x, top, x, bottom, c if near else cs)
+        put(g, x, foot, cs if near else tuple(max(0, v - 26) for v in cs))
+
+
+def bi_legs(g, xs, c, cs, top=15, bottom=17, foot=18):
+    """两足（鸟）。"""
+    for x in xs:
+        rect(g, x, top, x, bottom, c)
+        put(g, x, foot, cs)
+
+
 def outline(g):
     out = [r[:] for r in g]
     for y in range(N):
@@ -107,7 +122,7 @@ def lushu():
     rect(g, 11, 2, 11, 5, Ls)                 # 鬃毛
     rect(g, 0, 7, 0, 9, W)                    # 长吻
     neck(g, W)
-    body(g, L, Ls); legs(g, (13, 16, 18), L, Ls)
+    body(g, L, Ls); quad_legs(g, (12, 14, 16, 18), L, Ls)
     rect(g, 14, 11, 14, 12, Ls)
     rect(g, 19, 8, 19, 11, RT); put(g, 19, 7, RT)
     return g
@@ -123,7 +138,12 @@ def xuangui():
     rect(g, 9, 14, 19, 14, Gs)
     for x in (11, 14, 17): put(g, x, 9, Gs)
     put(g, 10, 11, Gs); put(g, 10, 13, Gs)      # 颈褶
-    legs(g, (10, 14, 18), G, Gs, top=14)
+    put(g, 14, 15, None)                      # 清掉甲的最底一点，免得被当成第五条腿
+    # 四足：近侧两条用亮绿，远侧两条压暗一档（近实远虚）
+    for _x, _c, _f in ((10, G, Gs), (12, Gs, (52, 66, 48)),
+                       (16, Gs, (52, 66, 48)), (18, G, Gs)):
+        rect(g, _x, 15, _x, 17, _c)
+        put(g, _x, 18, _f)
     return g
 
 
@@ -135,7 +155,7 @@ def han():
     neck(g, P, top=8, bottom=11)
     body(g, P, Ps)
     for x in (13, 15, 17): put(g, x, 10, P)
-    legs(g, (13, 16, 18), P, Ps)
+    quad_legs(g, (12, 14, 16, 18), P, Ps)
     return g
 
 
@@ -178,7 +198,7 @@ def bingfeng():
     body(g, DB, DBs)
     rect(g, 14, 5, 19, 10, DB)                # 后首
     eye_single(g, 16, 7)
-    legs(g, (13, 16, 18), DB, DBs)
+    quad_legs(g, (12, 14, 16, 18), DB, DBs)
     return g
 
 
@@ -192,7 +212,7 @@ def boyi():
     neck(g, Y1, top=8, bottom=11)
     body(g, Y1, Y2)
     rect(g, 19, 9, 19, 13, Y2); put(g, 18, 10, Y2)        # 尾扇
-    legs(g, (13, 16, 18), Y1, Y2)
+    quad_legs(g, (12, 14, 16, 18), Y1, Y2)
     return g
 
 
@@ -217,7 +237,7 @@ def qiongqi():
     neck(g, Q1)
     body(g, Q1, Q2)
     for x in (13, 15, 17): put(g, x, 10, Q2)
-    legs(g, (13, 16, 18), Q1, Q2)
+    quad_legs(g, (12, 14, 16, 18), Q1, Q2)
     return g
 
 
@@ -231,7 +251,7 @@ def longzhi():
     body(g, O1, O2)
     rect(g, 15, 5, 19, 8, O1); eye_single(g, 17, 6)       # 第二头
     rect(g, 19, 9, 19, 12, O2)                            # 多尾
-    legs(g, (13, 16, 18), O1, O2)
+    quad_legs(g, (12, 14, 16, 18), O1, O2)
     put(g, 13, 14, (232, 226, 210)); put(g, 17, 14, (232, 226, 210))
     return g
 
@@ -246,7 +266,7 @@ def yueyan():
     body(g, BL, BLs)
     rect(g, 16, 4, 18, 7, BL); rect(g, 18, 8, 19, 10, BL)  # 双翼
     rect(g, 17, 10, 18, 11, BL)                            # 翼根接身
-    legs(g, (13, 17), BL, BLs)
+    bi_legs(g, (13, 17), BL, BLs)                          # 鸟，两足
     return g
 
 
@@ -261,7 +281,7 @@ def chenghuang():
     body(g, A1, A2)
     rect(g, 14, 9, 15, 10, HR)                # 背角
     rect(g, 19, 8, 19, 11, A2); put(g, 18, 9, A2)
-    legs(g, (13, 16, 18), A1, A2)
+    quad_legs(g, (12, 14, 16, 18), A1, A2)
     return g
 
 

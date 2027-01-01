@@ -10,6 +10,7 @@
 | `docs/shanhai/01-scoring.md` | 三项打分法与分层规则（怎么从 391 条筛到 89 只） |
 | `docs/shanhai/02-sprite-spec.md` | 卡面精灵规格：20×20、描边、状态映射（**注意：其中"三档明暗"已在 v3 废弃，现行做法见 03 与 05**） |
 | `docs/shanhai/03-16x16-rules.md` | 画法规则演进全记录 v1→v8：四级优先级、硬参数、每条踩坑与代价 |
+| `docs/shanhai/04-codex-card.md` | 图鉴卡版式：1080×1920、屏/绿屏坐标、按包围盒居中 |
 | `docs/shanhai/05-sprite-memory.md` | **一页速查**：现行硬指标（头 11×9、眼 2×2 位置、身体 7×4、落地 y18）、校验清单、12 只剪影分工、动画参数。画新精灵先读它 |
 | `docs/shanhai/prototypes*/` | 各版本样张（16×16、20×20、v5/v7/v8 三版 12 只） |
 | `docs/shanhai/anim20/` | 20×20 双帧动画：12 只 GIF + A/B 对照图 |
