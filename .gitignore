@@ -1,0 +1,8 @@
+# 古图只留出处，不落地仓库（见 docs/shanhai/10-reference-policy.md）
+refs/
+docs/shanhai/refs/
+*.djvu
+
+# 生成物
+__pycache__/
+*.pyc

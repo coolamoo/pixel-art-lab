@@ -13,6 +13,10 @@
 | `docs/shanhai/04-codex-card.md` | 图鉴卡版式：1080×1920、屏/绿屏坐标、按包围盒居中 |
 | `docs/shanhai/05-sprite-memory.md` | **一页速查**：现行硬指标（头 11×9、眼 2×2 位置、身体 7×4、落地 y18）、校验清单、12 只剪影分工、动画参数。画新精灵先读它 |
 | `docs/shanhai/07-open-source-notes.md` | 开源调研：可用数据源（shj-ts-lib MIT 226 实体）、251 幅公有领域古图、随机流分离与出处指纹三条工程规则、待定五问 |
+| `docs/shanhai/09-release-version.md` | 出片版本对账：鹿蜀已发三腿不回改，后续一律按原文足数 |
+| `docs/shanhai/10-reference-policy.md` | **古图引用政策**：只留出处不落地仓库，manifest 字段与补录方法 |
+| `docs/shanhai/data/reference-manifest.json` | 古图清单：4 个公有领域图本 + 12 只精灵的参考对照（均 pending） |
+| `docs/shanhai/refcheck.py` | 清单校验：字段完整、ref 可解析、refs 目录无媒体文件 |
 | `docs/shanhai/prototypes*/` | 各版本样张（16×16、20×20、v5/v7/v8 三版 12 只） |
 | `docs/shanhai/anim20/` | 20×20 双帧动画：12 只 GIF + A/B 对照图 |
 | `docs/shanhai/gen20v8.py`、`gen20anim.py` | 现行生成脚本（含连通/用色/站立线/脸部留白四项自检） |

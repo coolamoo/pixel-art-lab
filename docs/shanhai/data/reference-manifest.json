@@ -1,0 +1,217 @@
+{
+  "schema": "shanhai-reference-manifest/1",
+  "updated": "2027-01-02",
+  "policy": "古图不落地仓库，只存出处与校验值；详见 docs/shanhai/10-reference-policy.md",
+  "sources": [
+    {
+      "id": "cadal-06050842",
+      "edition": "山海經·卷一~卷五（郭璞撰）",
+      "repository": "Wikimedia Commons",
+      "file": "CADAL06050842 山海經·卷一~卷五.djvu",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/CADAL06050842_%E5%B1%B1%E6%B5%B7%E7%B6%93%C2%B7%E5%8D%B7%E4%B8%80~%E5%8D%B7%E4%BA%94.djvu",
+      "sha1": "58fbd50a6c17d1bea8dbea2f13bc4400366a75f8",
+      "bytes": 6202944,
+      "license": "Public domain",
+      "license_note": "古籍原件公有领域；扫描件由馆藏机构数字化，商用前复核馆藏条款",
+      "verified_at": "2027-01-02",
+      "usable_for": "reference-only"
+    },
+    {
+      "id": "cadal-09001968",
+      "edition": "山海經·上（郭璞注；郝懿行）",
+      "repository": "Wikimedia Commons",
+      "file": "CADAL09001968 山海經·上.djvu",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/CADAL09001968_%E5%B1%B1%E6%B5%B7%E7%B6%93%C2%B7%E4%B8%8A.djvu",
+      "sha1": "b41ac1c8f88e5a9c31b12e748dac0c8e281ca76a",
+      "bytes": 6964953,
+      "license": "Public domain",
+      "license_note": "古籍原件公有领域；扫描件由馆藏机构数字化，商用前复核馆藏条款",
+      "verified_at": "2027-01-02",
+      "usable_for": "reference-only"
+    },
+    {
+      "id": "nlc-403-18607",
+      "edition": "山海經 卷一十五（國圖藏）",
+      "repository": "Wikimedia Commons",
+      "file": "NLC403-312001066437-18607 山海經 卷一十五.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/NLC403-312001066437-18607_%E5%B1%B1%E6%B5%B7%E7%B6%93_%E5%8D%B7%E4%B8%80%E5%8D%81%E4%BA%94.pdf",
+      "sha1": "846135eaa0f53d314cf0ef77530a7f67b917f0e0",
+      "bytes": 1583781,
+      "license": "Public domain",
+      "license_note": "古籍原件公有领域；扫描件由馆藏机构数字化，商用前复核馆藏条款",
+      "verified_at": "2027-01-02",
+      "usable_for": "reference-only"
+    },
+    {
+      "id": "ssid-12905391",
+      "edition": "山海經 1（郭璞传）",
+      "repository": "Wikimedia Commons",
+      "file": "SSID-12905391 山海經 1.pdf",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/SSID-12905391_%E5%B1%B1%E6%B5%B7%E7%B6%93_1.pdf",
+      "sha1": "f0dea5b8109f81f500c92526759a784931642c90",
+      "bytes": 23281538,
+      "license": "Public domain",
+      "license_note": "古籍原件公有领域；扫描件由馆藏机构数字化，商用前复核馆藏条款",
+      "verified_at": "2027-01-02",
+      "usable_for": "reference-only"
+    }
+  ],
+  "sprites": {
+    "lushu": {
+      "cn": "鹿蜀",
+      "juan": "南山经首",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "南山经首，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "xuangui": {
+      "cn": "旋龟",
+      "juan": "南山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "南山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "han": {
+      "cn": "䍺",
+      "juan": "南山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "南山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "jingwei": {
+      "cn": "精卫",
+      "juan": "北山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "北山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "lu": {
+      "cn": "鯥",
+      "juan": "南山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "南山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "bingfeng": {
+      "cn": "并封",
+      "juan": "海外西经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "海外西经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "boyi": {
+      "cn": "猼訑",
+      "juan": "南山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "南山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "bifang": {
+      "cn": "毕方",
+      "juan": "西山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "西山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "qiongqi": {
+      "cn": "穷奇",
+      "juan": "西山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "西山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "longzhi": {
+      "cn": "蠪侄",
+      "juan": "东山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "东山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "yueyan": {
+      "cn": "𪄀𪃑",
+      "juan": "北山经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "北山经，待定位到具体页与坐标"
+        }
+      ]
+    },
+    "chenghuang": {
+      "cn": "乘黄",
+      "juan": "海外西经",
+      "status": "pending",
+      "refs": [
+        {
+          "source": "cadal-06050842",
+          "page": null,
+          "crop": null,
+          "note": "海外西经，待定位到具体页与坐标"
+        }
+      ]
+    }
+  }
+}
