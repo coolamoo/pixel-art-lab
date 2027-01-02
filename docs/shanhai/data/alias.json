@@ -1,0 +1,63 @@
+{
+ "schema": "shanhai-alias/1",
+ "updated": "2027-01-02",
+ "note": "键是别名条目的 id，值是被指向的正式 id。字形异体与注疏通名分开标注来源。",
+ "alias": {
+  "bo-haiwaibei": [
+   "bo-xishan"
+  ],
+  "tuotuo-beishan-2": [
+   "tuotuo-beishan"
+  ],
+  "maoniu-zhongshan": [
+   "maoniu-beishan"
+  ],
+  "qitu-beishan": [
+   "qitu-xishan"
+  ]
+ },
+ "groups": [
+  {
+   "names": [
+    "驳",
+    "駮"
+   ],
+   "kind": "字形异体"
+  },
+  {
+   "names": [
+    "橐驼",
+    "橐駞"
+   ],
+   "kind": "字形异体"
+  },
+  {
+   "names": [
+    "旄牛",
+    "牦牛"
+   ],
+   "kind": "字形异写"
+  },
+  {
+   "names": [
+    "鵸䳜",
+    "鵸鵌"
+   ],
+   "kind": "字形异写"
+  },
+  {
+   "names": [
+    "狍鸮",
+    "饕餮"
+   ],
+   "kind": "郭璞注：狍鸮即饕餮"
+  },
+  {
+   "names": [
+    "帝江",
+    "浑敦"
+   ],
+   "kind": "注疏：帝江一作浑敦/混沌"
+  }
+ ]
+}

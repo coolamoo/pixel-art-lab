@@ -17,6 +17,11 @@
 | `docs/shanhai/10-reference-policy.md` | **古图引用政策**：只留出处不落地仓库，manifest 字段与补录方法 |
 | `docs/shanhai/data/reference-manifest.json` | 古图清单：4 个公有领域图本 + 12 只精灵的参考对照（均 pending） |
 | `docs/shanhai/refcheck.py` | 清单校验：字段完整、ref 可解析、refs 目录无媒体文件 |
+| `docs/shanhai/11-primary-key.md` | **主键规范**：拼音 id 规则、override 保留、别名表、fallback 清单 |
+| `docs/shanhai/data/beasts_391_v2.json` | 现行底表（id 为第一字段），原 `shanhai_391.csv` 仅留档 |
+| `docs/shanhai/data/pool_89_v2.csv` | 可画池 89 只，带 id |
+| `docs/shanhai/data/alias.json` | 别名表（目前 4 组字形异体，注疏类待补条目后再连） |
+| `docs/shanhai/build_ids.py`、`idcheck.py` | 主键生成与校验：`python3 docs/shanhai/idcheck.py [id或名称]` |
 | `docs/shanhai/prototypes*/` | 各版本样张（16×16、20×20、v5/v7/v8 三版 12 只） |
 | `docs/shanhai/anim20/` | 20×20 双帧动画：12 只 GIF + A/B 对照图 |
 | `docs/shanhai/gen20v8.py`、`gen20anim.py` | 现行生成脚本（含连通/用色/站立线/脸部留白四项自检） |
@@ -60,6 +65,7 @@
 ## 五、现行结论（2027-01-01）
 
 - 精灵 20×20，**头 11×9 → 眼 2×2 → 五官 → 身体 7×4 → 腿落地 y=18**，平涂 3–4 色，不许渐变和边缘光。
+- **主键已统一**：一律用拼音 id（`lushu` / `qiongqi`），中文名只做显示，编号只做排序，见 `11-primary-key.md`。
 - **12 只状态位已定稿**：鹿蜀、旋龟、䍺、精卫、鯥、并封、猼訑、毕方、穷奇、蠪侄、𪄀𪃑、乘黄；双帧呼吸动画 420ms。
 - 卡面状态只有 8 个，12 只留了余量；稀有度由获取来源决定，精灵只跟 WiFi 状态走。
 - 之后每一版都必须过 `face_check`（眼睛左右各留 2 格、上 3 下 2），这是 v5/v6 眼睛贴脸两次翻车换来的。
