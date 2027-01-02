@@ -234,10 +234,13 @@ def qiongqi():
     g = new()
     Q1, Q2 = (128, 118, 110), (86, 78, 72)
     face(g, c=Q1)
-    rect(g, 2, 0, 3, 2, HR); rect(g, 7, 0, 8, 2, HR)   # 双角（3 行）
+    # 双角删掉：docs/sprite-states.md 规定双角独占给䍺。
+    # 穷奇按「其状如牛，蝟毛」走背脊锯齿，形状差异从 6 格拉到 30 格以上。
     neck(g, Q1)
     body(g, Q1, Q2)
-    for x in (13, 15, 17): put(g, x, 10, Q2)
+    for x in (12, 14, 16, 18):
+        put(g, x, 9, HR); put(g, x, 10, Q2)            # 蝟毛：背脊两排尖刺
+    put(g, 11, 11, Q2); put(g, 19, 11, Q2)
     quad_legs(g, (12, 14, 16, 18), Q1, Q2)
     return g
 
